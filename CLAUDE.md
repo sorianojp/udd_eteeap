@@ -13,4 +13,4 @@ laravel-backend, react-frontend, qa, reviewer, security-auditor (applicant docum
 - Never print or commit `.env` values, keys, or keystores.
 
 ## Notes
-Write decisions and task summaries to `~/AIOffice/vault/udd_eteeap/`.
+Write decisions and task summaries to `~/JP/vault/udd_eteeap/`.
